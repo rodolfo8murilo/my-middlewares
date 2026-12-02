@@ -1,7 +1,8 @@
 [project]
 name = "middlewares"
 version = "0.1.0"
-description = ""
+description = "A collection of Scrapy middlewares for integrating different HTTP clients."
+license = "MIT"
 authors = [
     {name = "Rodolfo Murilo Barbosa Moura",email = "rodolfo8murilo@gmail.com"}
 ]
